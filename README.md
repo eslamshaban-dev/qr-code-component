@@ -11,7 +11,6 @@ This is a solution to the [QR code component challenge on Frontend Mentor](https
   - [Built with](#built-with)
   - [What I learned](#what-i-learned)
   - [Continued development](#continued-development)
-  - [AI Collaboration](#ai-collaboration)
 - [Author](#author)
 
 ## Overview
@@ -61,12 +60,6 @@ body {
   align-items: center;
 }
 ```
-
-### AI Collaboration
-
-I wrote the code myself. I used Claude only to help me get the exact
-sizes from the design, and to suggest better ways to write my code
-and follow best practices.
 
 ## Author
 
